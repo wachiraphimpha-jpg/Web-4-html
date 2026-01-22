@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card (Correct Semantic) - Wachira Pimpa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">    
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }        
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .product-card {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex; 
+            flex-direction: row; 
+            max-width: 850px;
+            width: 100%;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        .card-image {
+            flex: 1;
+            min-width: 350px;
+            margin: 0;
+            position: relative;
+        }
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .card-details {
+            flex: 1.2;
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        h2 {
+            color: #2c3e50;
+            font-size: 2rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        .description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            font-size: 1rem;
+        }
+        .price-tag {
+            font-size: 2rem;
+            color: #e74c3c;
+            font-weight: bold;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .old-price {
+            font-size: 1.2rem;
+            color: #95a5a6;
+            text-decoration: line-through;
+            font-weight: normal;
+        }
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        button {
+            padding: 14px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            font-family: 'Sarabun', sans-serif;
+            flex: 1;
+        }
+        .btn-cart {
+            background-color: transparent;
+            border: 2px solid #3498db;
+            color: #3498db;
+        }
+        .btn-cart:hover { background-color: #eaf6fd; }
+
+        .btn-buy {
+            background-color: #3498db;
+            color: white;
+        }
+        .btn-buy:hover { background-color: #2980b9; }
+        @media (max-width: 768px) {
+            .product-card {
+                flex-direction: column;
+                max-width: 400px;
+            }
+            .card-image {
+                min-width: 100%;
+                height: 250px;
+            }
+            .card-details { padding: 25px; }
+            h2 { font-size: 1.6rem; } 
+        }
+    </style>
+</head>
+<body>
+    <article class="product-card">        
+        <figure class="card-image">
+            <img src="https://image2url.com/r2/default/images/1768475403885-c2c3502d-6227-4ec1-8356-018f4ac0d24e.webp" 
+                 alt="Smartphone New Model 2026 Black Color">
+        </figure>
+        <div class="card-details">
+            <h2>Smartphone Pro Series 2026</h2>         
+            <p class="description">
+                Experience the ultimate performance with our latest AI-powered chip. 
+                Featuring a stunning OLED display and pro-grade camera system.
+            </p>
+            <div class="price-tag">
+                25,900 ฿ 
+                <span class="old-price">32,900 ฿</span>
+            </div>
+            <div class="action-buttons">
+                <button type="button" class="btn-cart" aria-label="Add Smartphone Pro Series 2026 to Cart">
+                    Add to Cart
+                </button>
+                <button type="button" class="btn-buy" aria-label="Buy Smartphone Pro Series 2026 Now">
+                    Buy Now
+                </button>
+            </div>
+        </div>
+
+    </article>
+</body>
+</html>
